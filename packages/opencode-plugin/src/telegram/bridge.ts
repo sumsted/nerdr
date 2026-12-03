@@ -25,7 +25,7 @@ import {
 import { errorMessage, telegramLog } from "./log.js";
 
 const EMPTY_KEYBOARD: TelegramInlineKeyboard = { inline_keyboard: [] };
-const MAX_AGENTS = 10;
+const MAX_AGENTS = 20;
 
 type SessionInfo = TelegramSessionInfo;
 
